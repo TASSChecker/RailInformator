@@ -1,0 +1,27 @@
+<Window xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Общие горячие клавиши" Width="420" SizeToContent="Height" ResizeMode="NoResize" ShowInTaskbar="False"
+        WindowStartupLocation="CenterOwner" Background="#FF17224A" Foreground="White">
+  <StackPanel Margin="18">
+    <TextBlock Text="Пуск / продолжить"/>
+    <TextBox x:Name="PlayBox" IsReadOnly="True"/>
+    <TextBlock Text="Пауза / продолжить"/>
+    <TextBox x:Name="PauseBox" IsReadOnly="True"/>
+    <TextBlock Text="Следующее"/>
+    <TextBox x:Name="NextBox" IsReadOnly="True"/>
+    <TextBlock Text="Предыдущее"/>
+    <TextBox x:Name="PrevBox" IsReadOnly="True"/>
+    <TextBlock Text="Повторить"/>
+    <TextBox x:Name="RepeatBox" IsReadOnly="True"/>
+    <TextBlock Text="Стоп"/>
+    <TextBox x:Name="StopBox" IsReadOnly="True"/>
+    <TextBlock Text="Пассивный режим вкл/выкл"/>
+    <TextBox x:Name="PassiveBox" IsReadOnly="True"/>
+    <TextBlock Text="Реклама / информационное объявление"/>
+    <TextBox x:Name="AdBox" IsReadOnly="True"/>
+    <TextBlock Text="Щёлкните в поле и нажмите сочетание. Delete — убрать." Opacity="0.6" TextWrapping="Wrap" Margin="0,0,0,10"/>
+    <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+      <Button x:Name="BtnOk" Content="Сохранить" Focusable="True"/>
+      <Button Content="Отмена" IsCancel="True" Focusable="True"/>
+    </StackPanel>
+  </StackPanel>
+</Window>

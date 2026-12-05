@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Library>
+  <Tracks>
+    <Track><Title>Вся запись целиком</Title><File>info.wav</File><Start>6.4</Start><End>265.0</End><Hotkey></Hotkey></Track>
+    <Track><Title>Объявление 01</Title><File>info.wav</File><Start>6.52</Start><End>16.94</End><Hotkey></Hotkey></Track>
+    <Track><Title>Объявление 02</Title><File>info.wav</File><Start>17.68</Start><End>52.44</End><Hotkey></Hotkey></Track>
+    <Track><Title>Объявление 03</Title><File>info.wav</File><Start>52.72</Start><End>96.36</End><Hotkey></Hotkey></Track>
+    <Track><Title>Объявление 04</Title><File>info.wav</File><Start>96.96</Start><End>105.6</End><Hotkey></Hotkey></Track>
+    <Track><Title>Объявление 05</Title><File>info.wav</File><Start>106.22</Start><End>139.36</End><Hotkey></Hotkey></Track>
+    <Track><Title>Объявление 06</Title><File>info.wav</File><Start>139.78</Start><End>194.78</End><Hotkey></Hotkey></Track>
+    <Track><Title>Объявление 07</Title><File>info.wav</File><Start>195.44</Start><End>242.78</End><Hotkey></Hotkey></Track>
+    <Track><Title>Объявление 08</Title><File>info.wav</File><Start>243.56</Start><End>265.0</End><Hotkey></Hotkey></Track>
+  </Tracks>
+</Library>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Library>
+  <Tracks>
+    <Track><Title>Вся запись целиком</Title><File>novoper.wav</File><Start>0</Start><End>93.2</End><Hotkey></Hotkey></Track>
+    <Track><Title>Фрагмент 01</Title><File>novoper.wav</File><Start>0</Start><End>4.14</End><Hotkey></Hotkey></Track>
+    <Track><Title>Фрагмент 02</Title><File>novoper.wav</File><Start>4.26</Start><End>11.11</End><Hotkey></Hotkey></Track>
+    <Track><Title>Фрагмент 03</Title><File>novoper.wav</File><Start>11.14</Start><End>17.18</End><Hotkey></Hotkey></Track>
+    <Track><Title>Фрагмент 04</Title><File>novoper.wav</File><Start>17.2</Start><End>23.83</End><Hotkey></Hotkey></Track>
+    <Track><Title>Фрагмент 05</Title><File>novoper.wav</File><Start>23.86</Start><End>36.28</End><Hotkey></Hotkey></Track>
+    <Track><Title>Фрагмент 06</Title><File>novoper.wav</File><Start>36.3</Start><End>39.65</End><Hotkey></Hotkey></Track>
+    <Track><Title>Фрагмент 07</Title><File>novoper.wav</File><Start>39.68</Start><End>43.73</End><Hotkey></Hotkey></Track>
+    <Track><Title>Фрагмент 08</Title><File>novoper.wav</File><Start>43.78</Start><End>47.2</End><Hotkey></Hotkey></Track>
+    <Track><Title>Фрагмент 09</Title><File>novoper.wav</File><Start>47.3</Start><End>51.74</End><Hotkey></Hotkey></Track>
+    <Track><Title>Фрагмент 10</Title><File>novoper.wav</File><Start>51.84</Start><End>56.96</End><Hotkey></Hotkey></Track>
+    <Track><Title>Фрагмент 11</Title><File>novoper.wav</File><Start>57.12</Start><End>70.62</End><Hotkey></Hotkey></Track>
+    <Track><Title>Фрагмент 12</Title><File>novoper.wav</File><Start>70.62</Start><End>74.44</End><Hotkey></Hotkey></Track>
+    <Track><Title>Фрагмент 13</Title><File>novoper.wav</File><Start>74.56</Start><End>78.98</End><Hotkey></Hotkey></Track>
+    <Track><Title>Фрагмент 14</Title><File>novoper.wav</File><Start>79.06</Start><End>93.2</End><Hotkey></Hotkey></Track>
+  </Tracks>
+</Library>

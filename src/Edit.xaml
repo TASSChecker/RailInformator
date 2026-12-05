@@ -1,0 +1,23 @@
+<Window xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Объявление" Width="420" SizeToContent="Height" ResizeMode="NoResize" ShowInTaskbar="False"
+        WindowStartupLocation="CenterOwner" Background="#FF17224A" Foreground="White">
+  <StackPanel Margin="18">
+    <TextBlock Text="Название"/>
+    <TextBox x:Name="TitleBox"/>
+    <TextBlock Text="Начало, сек"/>
+    <TextBox x:Name="StartBox"/>
+    <TextBlock Text="Конец, сек"/>
+    <TextBox x:Name="EndBox"/>
+    <TextBlock Text="Горячая клавиша"/>
+    <TextBox x:Name="KeyBox" IsReadOnly="True"/>
+    <TextBlock Text="Щёлкните в поле и нажмите сочетание. Delete — убрать." Opacity="0.6" TextWrapping="Wrap" Margin="0,0,0,10"/>
+    <StackPanel Orientation="Horizontal" Margin="0,0,0,12">
+      <Button x:Name="BtnListen" Content="▶ Прослушать"/>
+      <Button x:Name="BtnSilence" Content="■ Стоп"/>
+    </StackPanel>
+    <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+      <Button x:Name="BtnOk" Content="Сохранить" Focusable="True"/>
+      <Button Content="Отмена" IsCancel="True" Focusable="True"/>
+    </StackPanel>
+  </StackPanel>
+</Window>

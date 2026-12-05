@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Library>
+  <Tracks>
+    <Track><Title>Вся запись целиком</Title><File>kursk_serpuhov.wav</File><Start>0</Start><End>265.89</End><Hotkey></Hotkey></Track>
+    <Track><Title>Фрагмент 01</Title><File>kursk_serpuhov.wav</File><Start>0.6</Start><End>15.92</End><Hotkey></Hotkey></Track>
+    <Track><Title>Фрагмент 02</Title><File>kursk_serpuhov.wav</File><Start>17.14</Start><End>22.4</End><Hotkey></Hotkey></Track>
+    <Track><Title>Фрагмент 03</Title><File>kursk_serpuhov.wav</File><Start>23.26</Start><End>34.32</End><Hotkey></Hotkey></Track>
+    <Track><Title>Фрагмент 04</Title><File>kursk_serpuhov.wav</File><Start>35.34</Start><End>50.88</End><Hotkey></Hotkey></Track>
+    <Track><Title>Фрагмент 05</Title><File>kursk_serpuhov.wav</File><Start>52.38</Start><End>66.34</End><Hotkey></Hotkey></Track>
+    <Track><Title>Фрагмент 06</Title><File>kursk_serpuhov.wav</File><Start>67.2</Start><End>71.22</End><Hotkey></Hotkey></Track>
+    <Track><Title>Фрагмент 07</Title><File>kursk_serpuhov.wav</File><Start>72.88</Start><End>78.28</End><Hotkey></Hotkey></Track>
+    <Track><Title>Фрагмент 08</Title><File>kursk_serpuhov.wav</File><Start>80.56</Start><End>84.82</End><Hotkey></Hotkey></Track>
+    <Track><Title>Фрагмент 09</Title><File>kursk_serpuhov.wav</File><Start>86.0</Start><End>103.52</End><Hotkey></Hotkey></Track>
+    <Track><Title>Фрагмент 10</Title><File>kursk_serpuhov.wav</File><Start>105.38</Start><End>109.4</End><Hotkey></Hotkey></Track>
+    <Track><Title>Фрагмент 11</Title><File>kursk_serpuhov.wav</File><Start>110.22</Start><End>116.72</End><Hotkey></Hotkey></Track>
+    <Track><Title>Фрагмент 12</Title><File>kursk_serpuhov.wav</File><Start>117.66</Start><End>119.84</End><Hotkey></Hotkey></Track>
+    <Track><Title>Фрагмент 13</Title><File>kursk_serpuhov.wav</File><Start>120.82</Start><End>127.38</End><Hotkey></Hotkey></Track>
+    <Track><Title>Фрагмент 14</Title><File>kursk_serpuhov.wav</File><Start>128.62</Start><End>161.3</End><Hotkey></Hotkey></Track>
+    <Track><Title>Фрагмент 15</Title><File>kursk_serpuhov.wav</File><Start>163.16</Start><End>166.88</End><Hotkey></Hotkey></Track>
+    <Track><Title>Фрагмент 16</Title><File>kursk_serpuhov.wav</File><Start>168.54</Start><End>173.92</End><Hotkey></Hotkey></Track>
+    <Track><Title>Фрагмент 17</Title><File>kursk_serpuhov.wav</File><Start>176.2</Start><End>194.54</End><Hotkey></Hotkey></Track>
+    <Track><Title>Фрагмент 18</Title><File>kursk_serpuhov.wav</File><Start>196.4</Start><End>204.9</End><Hotkey></Hotkey></Track>
+    <Track><Title>Фрагмент 19</Title><File>kursk_serpuhov.wav</File><Start>206.38</Start><End>219.64</End><Hotkey></Hotkey></Track>
+    <Track><Title>Фрагмент 20</Title><File>kursk_serpuhov.wav</File><Start>220.64</Start><End>230.88</End><Hotkey></Hotkey></Track>
+    <Track><Title>Фрагмент 21</Title><File>kursk_serpuhov.wav</File><Start>232.64</Start><End>237.9</End><Hotkey></Hotkey></Track>
+    <Track><Title>Фрагмент 22</Title><File>kursk_serpuhov.wav</File><Start>238.76</Start><End>244.64</End><Hotkey></Hotkey></Track>
+    <Track><Title>Фрагмент 23</Title><File>kursk_serpuhov.wav</File><Start>245.56</Start><End>250.72</End><Hotkey></Hotkey></Track>
+    <Track><Title>Фрагмент 24</Title><File>kursk_serpuhov.wav</File><Start>251.6</Start><End>254.04</End><Hotkey></Hotkey></Track>
+    <Track><Title>Фрагмент 25</Title><File>kursk_serpuhov.wav</File><Start>254.9</Start><End>261.42</End><Hotkey></Hotkey></Track>
+  </Tracks>
+</Library>

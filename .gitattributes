@@ -1,0 +1,4 @@
+*.packed binary
+*.jpg binary
+*.ico binary
+*.bat -text

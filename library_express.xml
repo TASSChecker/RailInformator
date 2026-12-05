@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Library>
+  <Tracks>
+    <Track><Title>Вся запись целиком</Title><File>express.wav</File><Start>0</Start><End>92.74</End><Hotkey></Hotkey></Track>
+    <Track><Title>Фрагмент 01</Title><File>express.wav</File><Start>0.02</Start><End>16.5</End><Hotkey></Hotkey></Track>
+    <Track><Title>Фрагмент 02</Title><File>express.wav</File><Start>17.24</Start><End>23.8</End><Hotkey></Hotkey></Track>
+    <Track><Title>Фрагмент 03</Title><File>express.wav</File><Start>24.02</Start><End>34.96</End><Hotkey></Hotkey></Track>
+    <Track><Title>Фрагмент 04</Title><File>express.wav</File><Start>35.1</Start><End>39.58</End><Hotkey></Hotkey></Track>
+    <Track><Title>Фрагмент 05</Title><File>express.wav</File><Start>39.96</Start><End>46.1</End><Hotkey></Hotkey></Track>
+    <Track><Title>Фрагмент 06</Title><File>express.wav</File><Start>46.48</Start><End>56.32</End><Hotkey></Hotkey></Track>
+    <Track><Title>Фрагмент 07</Title><File>express.wav</File><Start>56.62</Start><End>61.85</End><Hotkey></Hotkey></Track>
+    <Track><Title>Фрагмент 08</Title><File>express.wav</File><Start>61.92</Start><End>69.16</End><Hotkey></Hotkey></Track>
+    <Track><Title>Фрагмент 09</Title><File>express.wav</File><Start>69.32</Start><End>72.18</End><Hotkey></Hotkey></Track>
+    <Track><Title>Фрагмент 10</Title><File>express.wav</File><Start>72.58</Start><End>78.12</End><Hotkey></Hotkey></Track>
+    <Track><Title>Фрагмент 11</Title><File>express.wav</File><Start>78.24</Start><End>92.42</End><Hotkey></Hotkey></Track>
+  </Tracks>
+</Library>

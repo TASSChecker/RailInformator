@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Library>
+  <Tracks>
+    <Track><Title>Вся запись целиком</Title><File>aeroport2.wav</File><Start>6.0</Start><End>128.55</End><Hotkey></Hotkey></Track>
+    <Track><Title>Фрагмент 01</Title><File>aeroport2.wav</File><Start>6.02</Start><End>13.48</End><Hotkey></Hotkey></Track>
+    <Track><Title>Фрагмент 02</Title><File>aeroport2.wav</File><Start>13.98</Start><End>20.58</End><Hotkey></Hotkey></Track>
+    <Track><Title>Фрагмент 03</Title><File>aeroport2.wav</File><Start>21.2</Start><End>26.72</End><Hotkey></Hotkey></Track>
+    <Track><Title>Фрагмент 04</Title><File>aeroport2.wav</File><Start>27.32</Start><End>33.2</End><Hotkey></Hotkey></Track>
+    <Track><Title>Фрагмент 05</Title><File>aeroport2.wav</File><Start>33.98</Start><End>38.46</End><Hotkey></Hotkey></Track>
+    <Track><Title>Фрагмент 06</Title><File>aeroport2.wav</File><Start>38.92</Start><End>44.56</End><Hotkey></Hotkey></Track>
+    <Track><Title>Фрагмент 07</Title><File>aeroport2.wav</File><Start>45.02</Start><End>49.14</End><Hotkey></Hotkey></Track>
+    <Track><Title>Фрагмент 08</Title><File>aeroport2.wav</File><Start>49.4</Start><End>54.88</End><Hotkey></Hotkey></Track>
+    <Track><Title>Фрагмент 09</Title><File>aeroport2.wav</File><Start>55.28</Start><End>59.5</End><Hotkey></Hotkey></Track>
+    <Track><Title>Фрагмент 10</Title><File>aeroport2.wav</File><Start>60.32</Start><End>66.2</End><Hotkey></Hotkey></Track>
+    <Track><Title>Фрагмент 11</Title><File>aeroport2.wav</File><Start>66.5</Start><End>71.08</End><Hotkey></Hotkey></Track>
+    <Track><Title>Фрагмент 12</Title><File>aeroport2.wav</File><Start>71.62</Start><End>77.48</End><Hotkey></Hotkey></Track>
+    <Track><Title>Фрагмент 13</Title><File>aeroport2.wav</File><Start>77.86</Start><End>82.44</End><Hotkey></Hotkey></Track>
+    <Track><Title>Фрагмент 14</Title><File>aeroport2.wav</File><Start>82.86</Start><End>88.76</End><Hotkey></Hotkey></Track>
+    <Track><Title>Фрагмент 15</Title><File>aeroport2.wav</File><Start>89.08</Start><End>93.7</End><Hotkey></Hotkey></Track>
+    <Track><Title>Фрагмент 16</Title><File>aeroport2.wav</File><Start>94.2</Start><End>100.0</End><Hotkey></Hotkey></Track>
+    <Track><Title>Фрагмент 17</Title><File>aeroport2.wav</File><Start>100.32</Start><End>105.1</End><Hotkey></Hotkey></Track>
+    <Track><Title>Фрагмент 18</Title><File>aeroport2.wav</File><Start>105.66</Start><End>111.76</End><Hotkey></Hotkey></Track>
+    <Track><Title>Фрагмент 19</Title><File>aeroport2.wav</File><Start>112.32</Start><End>117.62</End><Hotkey></Hotkey></Track>
+    <Track><Title>Фрагмент 20</Title><File>aeroport2.wav</File><Start>118.72</Start><End>125.32</End><Hotkey></Hotkey></Track>
+    <Track><Title>Фрагмент 21</Title><File>aeroport2.wav</File><Start>126.12</Start><End>128.55</End><Hotkey></Hotkey></Track>
+  </Tracks>
+</Library>

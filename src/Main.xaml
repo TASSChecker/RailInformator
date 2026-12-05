@@ -1,0 +1,104 @@
+<Window xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:shell="clr-namespace:System.Windows.Shell;assembly=PresentationFramework"
+        Title="RailInformator" Width="880" Height="670" MinWidth="780" MinHeight="620"
+        WindowStartupLocation="CenterScreen" WindowStyle="None" Background="#FF101a33" Foreground="White" UseLayoutRounding="True">
+  <shell:WindowChrome.WindowChrome>
+    <shell:WindowChrome CaptionHeight="48" GlassFrameThickness="-1" ResizeBorderThickness="6" CornerRadius="0" UseAeroCaptionButtons="False"/>
+  </shell:WindowChrome.WindowChrome>
+  <Grid>
+    <Border x:Name="Backdrop">
+      <Border.Background>
+        <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+          <GradientStop Color="#FF0B1230" Offset="0"/><GradientStop Color="#FF1B2A5C" Offset="0.5"/><GradientStop Color="#FF0F3B4F" Offset="1"/>
+        </LinearGradientBrush>
+      </Border.Background>
+    </Border>
+    <Canvas IsHitTestVisible="False" ClipToBounds="True">
+      <Ellipse Canvas.Left="-100" Canvas.Top="-80" Width="420" Height="420">
+        <Ellipse.Fill><RadialGradientBrush><GradientStop Color="#775B8CFF" Offset="0"/><GradientStop Color="#005B8CFF" Offset="1"/></RadialGradientBrush></Ellipse.Fill>
+      </Ellipse>
+      <Ellipse Canvas.Left="440" Canvas.Top="240" Width="520" Height="520">
+        <Ellipse.Fill><RadialGradientBrush><GradientStop Color="#6622D3C5" Offset="0"/><GradientStop Color="#0022D3C5" Offset="1"/></RadialGradientBrush></Ellipse.Fill>
+      </Ellipse>
+      <Ellipse Canvas.Left="150" Canvas.Top="300" Width="360" Height="360">
+        <Ellipse.Fill><RadialGradientBrush><GradientStop Color="#55C46BFF" Offset="0"/><GradientStop Color="#00C46BFF" Offset="1"/></RadialGradientBrush></Ellipse.Fill>
+      </Ellipse>
+    </Canvas>
+
+    <Grid Margin="14,0,14,10">
+      <Grid.RowDefinitions><RowDefinition Height="48"/><RowDefinition Height="*"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+
+      <DockPanel Grid.Row="0">
+        <StackPanel DockPanel.Dock="Right" Orientation="Horizontal" VerticalAlignment="Center">
+          <Button x:Name="BtnBack" Content="◀ Информаторы" Padding="12,4" shell:WindowChrome.IsHitTestVisibleInChrome="True"/>
+          <Button x:Name="BtnKeys" Content="Клавиши" Padding="12,4" shell:WindowChrome.IsHitTestVisibleInChrome="True"/>
+          <Button x:Name="BtnMin" Content="—" Padding="10,4" shell:WindowChrome.IsHitTestVisibleInChrome="True"/>
+          <Button x:Name="BtnClose" Content="✕" Padding="10,4" shell:WindowChrome.IsHitTestVisibleInChrome="True"/>
+        </StackPanel>
+        <TextBlock x:Name="Header" TextTrimming="CharacterEllipsis" Text="RailInformator  v1.0" FontSize="16" FontWeight="SemiBold" VerticalAlignment="Center" Margin="6,0"/>
+      </DockPanel>
+
+      <Grid Grid.Row="1">
+        <Grid.ColumnDefinitions><ColumnDefinition Width="320"/><ColumnDefinition Width="12"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
+
+        <Grid Grid.Column="0">
+          <Grid.RowDefinitions><RowDefinition Height="*"/><RowDefinition Height="12"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+          <Border Grid.Row="0" Style="{StaticResource Card}">
+            <DockPanel>
+              <TextBlock x:Name="NowState" DockPanel.Dock="Top" Text="СЕЙЧАС" FontSize="11" Opacity="0.6"/>
+              <UniformGrid DockPanel.Dock="Bottom" Columns="5">
+                <Button x:Name="BtnPrev" Content="◀◀" ToolTip="Назад" Height="46" Padding="0"/>
+                <Button x:Name="BtnPlay" Content="▶" ToolTip="Пуск / продолжить" Height="46" Padding="0" FontSize="18" Background="#6648B8FF"/>
+                <Button x:Name="BtnPause" Content="❚❚" ToolTip="Пауза / продолжить" Height="46" Padding="0"/>
+                <Button x:Name="BtnStop" Content="■" ToolTip="Стоп" Height="46" Padding="0" FontSize="18"/>
+                <Button x:Name="BtnNext" Content="▶▶" ToolTip="Следующее" Height="46" Padding="0"/>
+              </UniformGrid>
+              <StackPanel DockPanel.Dock="Bottom" Margin="0,0,0,12">
+                <ProgressBar x:Name="Progress" Height="6" Maximum="1" Background="#22FFFFFF" Foreground="#FF6FD3FF" BorderThickness="0"/>
+                <TextBlock x:Name="NowTime" Text="0:00 / 0:00" HorizontalAlignment="Right" Opacity="0.7" Margin="0,6,0,0"/>
+              </StackPanel>
+              <TextBlock x:Name="NowTitle" Text="Выберите объявление" FontSize="22" FontWeight="SemiBold" TextWrapping="Wrap" TextTrimming="CharacterEllipsis" VerticalAlignment="Center"/>
+            </DockPanel>
+          </Border>
+          <Border Grid.Row="2" Style="{StaticResource Card}">
+            <StackPanel>
+              <TextBlock Text="Громкость" Opacity="0.7"/>
+              <Slider x:Name="Volume" Maximum="1" Margin="0,4,0,8" Focusable="False" IsMoveToPointEnabled="True"/>
+              <CheckBox x:Name="ChkTop" Content="Поверх всех окон"/>
+              <CheckBox x:Name="ChkPassive" Content="Пассивный режим (не забирает фокус)"/>
+              <CheckBox x:Name="ChkAds" Content="Транслировать рекламные объявления"/>
+              <Button x:Name="BtnAds" Content="Файлы рекламы…" HorizontalAlignment="Left" Padding="12,5"/>
+            </StackPanel>
+          </Border>
+        </Grid>
+
+        <Border Grid.Column="2" Style="{StaticResource Card}" Padding="10">
+          <DockPanel>
+            <WrapPanel DockPanel.Dock="Bottom" Margin="0,6,0,0">
+              <Button x:Name="BtnAdd" Content="+ WAV"/>
+              <Button x:Name="BtnEdit" Content="Изменить"/>
+              <Button x:Name="BtnCopy" Content="Дублировать"/>
+              <Button x:Name="BtnMerge" Content="Склеить со след."/>
+              <Button x:Name="BtnUp" Content="↑"/>
+              <Button x:Name="BtnDown" Content="↓"/>
+              <Button x:Name="BtnDelete" Content="Удалить"/>
+            </WrapPanel>
+            <ListBox x:Name="Tracks" Background="Transparent" BorderThickness="0" ScrollViewer.HorizontalScrollBarVisibility="Disabled">
+              <ListBox.ItemTemplate>
+                <DataTemplate>
+                  <DockPanel>
+                    <TextBlock DockPanel.Dock="Right" Text="{Binding DurationText, Mode=OneWay}" Opacity="0.6" Margin="12,0,0,0"/>
+                    <TextBlock DockPanel.Dock="Right" Text="{Binding HotkeyText, Mode=OneWay}" Foreground="#FF9FE3FF" FontSize="11" VerticalAlignment="Center"/>
+                    <TextBlock Text="{Binding DisplayTitle, Mode=OneWay}" TextTrimming="CharacterEllipsis"/>
+                  </DockPanel>
+                </DataTemplate>
+              </ListBox.ItemTemplate>
+            </ListBox>
+          </DockPanel>
+        </Border>
+      </Grid>
+
+      <TextBlock x:Name="Status" Grid.Row="2" Margin="6,8,0,0" FontSize="11" Opacity="0.65" TextTrimming="CharacterEllipsis"/>
+    </Grid>
+  </Grid>
+</Window>
