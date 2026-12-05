@@ -1,6 +1,8 @@
 using System;
 using System.IO;
+using System.Net;
 using System.Reflection;
+using System.Threading;
 using System.Windows;
 using System.Windows.Controls;
 using System.Windows.Input;
@@ -41,16 +43,54 @@ namespace RailInformator
         static ImageBrush Picture(string resource)
         {
             using (Stream s = Assembly.GetExecutingAssembly().GetManifestResourceStream(resource))
+                return Decode(s);
+        }
+
+        static ImageBrush Decode(Stream s)
+        {
+            BitmapImage image = new BitmapImage();
+            image.BeginInit();
+            image.CacheOption = BitmapCacheOption.OnLoad;
+            image.StreamSource = s;
+            image.EndInit();
+            ImageBrush brush = new ImageBrush(image);
+            brush.Stretch = Stretch.UniformToFill;
+            return brush;
+        }
+
+        const string SplashUrl = "https://raw.githubusercontent.com/TASSChecker/RailInformator/main/assets/splash.jpg";
+
+        // The splash is taken from the repository, so it can change without a new release.
+        // Offline: the last downloaded picture, otherwise the one built into the exe.
+        static ImageBrush Splash()
+        {
+            string cache = Path.Combine(Library.BaseDir, "splash.jpg");
+            try
             {
-                BitmapImage image = new BitmapImage();
-                image.BeginInit();
-                image.CacheOption = BitmapCacheOption.OnLoad;
-                image.StreamSource = s;
-                image.EndInit();
-                ImageBrush brush = new ImageBrush(image);
-                brush.Stretch = Stretch.UniformToFill;
-                return brush;
+                ServicePointManager.SecurityProtocol = (SecurityProtocolType)3072; // TLS 1.2
+                byte[] data = null;
+                Thread download = new Thread(delegate()
+                {
+                    try
+                    {
+                        using (WebClient c = new WebClient()) data = c.DownloadData(SplashUrl);
+                    }
+                    catch (WebException) { }
+                });
+                download.IsBackground = true;
+                download.Start();
+                if (download.Join(3000) && data != null)
+                {
+                    ImageBrush fresh = Decode(new MemoryStream(data)); // throws if it is not a picture
+                    try { File.WriteAllBytes(cache, data); }
+                    catch (IOException) { }
+                    catch (UnauthorizedAccessException) { }
+                    return fresh;
+                }
+                if (File.Exists(cache)) return Decode(new MemoryStream(File.ReadAllBytes(cache)));
             }
+            catch (Exception) { } // a bad download or cache must not stop the program
+            return Picture("splash.jpg");
         }
 
         static DoubleAnimation Fade(double from, double to, double seconds)
@@ -63,7 +103,7 @@ namespace RailInformator
         {
             Window w = (Window)Ui.Load("Splash.xaml");
             Border picture = Ui.Find<Border>(w, "Picture");
-            picture.Background = Picture("splash.jpg");
+            picture.Background = Splash();
             bool closed = false;
             Action close = delegate
             {
