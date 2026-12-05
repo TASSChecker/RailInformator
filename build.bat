@@ -7,6 +7,7 @@ set "FW=%WINDIR%\Microsoft.NET\Framework64\v4.0.30319"
 if not exist "%FW%\csc.exe" set "FW=%WINDIR%\Microsoft.NET\Framework\v4.0.30319"
 if not exist "%FW%\csc.exe" goto nocsc
 
+if defined NO_AUDIO goto compile
 if not exist Audio\kursk_serpuhov.packed goto noaudio
 if not exist Audio\kaluga1.packed goto noaudio
 if not exist Audio\aeroport2.packed goto noaudio
@@ -16,6 +17,7 @@ if not exist Audio\suhinichi.packed goto noaudio
 if not exist Audio\express.packed goto noaudio
 if not exist Audio\novoper.packed goto noaudio
 if not exist Audio\info.packed goto noaudio
+:compile
 if not exist dist mkdir dist
 if not exist dist\Audio mkdir dist\Audio
 if not exist dist\Ads mkdir dist\Ads
@@ -34,7 +36,7 @@ if errorlevel 1 goto failed
 rem existing audio and settings in dist are never overwritten
 "%FW%\csc.exe" /nologo /codepage:65001 /out:dist\unpack.exe tools\Unpack.cs
 if errorlevel 1 goto failed
-dist\unpack.exe Audio dist\Audio
+if not defined NO_AUDIO dist\unpack.exe Audio dist\Audio
 if errorlevel 1 goto failed
 del dist\unpack.exe
 for %%f in (library*.xml) do if not exist "dist\%%~nxf" copy "%%f" dist\ >nul
